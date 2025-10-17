@@ -1,11 +1,7 @@
-import React from "react"
-import "./Sidebar.css"
-import { Link } from "react-router-dom"
-import {
-  TrendingUp,
-  Inventory2
-} from "@mui/icons-material"
-
+import React from "react";
+import { Link } from "react-router-dom";
+import { TrendingUp, Inventory2, Dashboard as DashboardIcon } from "@mui/icons-material";
+import "./Sidebar.css";
 
 function Sidebar() {
   return (
@@ -26,13 +22,17 @@ function Sidebar() {
                 Products
               </li>
             </Link>
-
-
+            <Link to="/dashboard" className="link">
+              <li className="sidebarListItem">
+                <DashboardIcon className="sidebarIcon" />
+                Dashboard
+              </li>
+            </Link>
           </ul>
         </div>
       </div>
     </div>
-  )
+  );
 }
 
-export default Sidebar
+export default Sidebar;

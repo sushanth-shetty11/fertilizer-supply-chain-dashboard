@@ -1,0 +1,47 @@
+.topFertilizersContainer {
+  display: flex;
+  justify-content: space-around;
+  gap: 60px;
+  margin-top: 28px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.topFertilizersBlock {
+  background-color: #fefefe;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.07);
+  border-radius: 10px;
+  padding: 22px 30px;
+  min-width: 280px;
+  max-width: 350px;
+}
+
+.topFertilizersBlock h3 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.topFertilizersBlock ul {
+  list-style-type: disc;
+  padding-left: 18px;
+}
+
+.topFertilizersBlock li {
+  font-size: 1.05rem;
+  color: #34495e;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .topFertilizersContainer {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .topFertilizersBlock {
+    width: 90%;
+    max-width: 100%;
+  }
+}
