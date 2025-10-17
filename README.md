@@ -10,7 +10,6 @@
     A Dashboard for chemical fertilizer company
     <br />
     <br />
-
   </p>
 </div>
 
@@ -28,8 +27,14 @@
       <a href="#getting-started">Getting Started</a>
       <ul>
         <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
+        <li><a href="#installation-and-setup">Installation and Setup</a></li>
       </ul>
+    </li>
+    <li>
+      <a href="#project-overview">Project Overview & Features</a>
+    </li>
+    <li>
+      <a href="#future-enhancements">Future Enhancements</a>
     </li>
   </ol>
 </details>
@@ -38,18 +43,18 @@
 
 ## About The Project
 
-The project is to create a dashboard for fyllo, displaying the table, which contains the list of fertilizer and their details like availability, requirements etc. And the analytics which is shown in graph so the user can easily know about the insights.Finally this project contains some dummy placeholders to make it look good eg: Navbar.
+The project is to create a dashboard for Fyllo, displaying a table containing a list of fertilizers with details such as availability and requirements. The analytics are shown in graphs, allowing users to easily gain insights. The project also contains some dummy placeholders to enhance the UI, such as a Navbar.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 ### Built With
 
-Here is the list of libraries and frameworks used for the project
+Here is the list of libraries and frameworks used for the project:
 
 - [React.js](https://reactjs.org/)
-- [Ag Grid](https://reactjs.org/)
-- [Re Charts](https://reactjs.org/)
-- [Material UI](https://reactjs.org/)
+- [Ag Grid](https://www.ag-grid.com/react-data-grid/)
+- [Recharts](https://recharts.org/en-US/)
+- [Material UI](https://mui.com/)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -61,33 +66,54 @@ To get a local copy up and running follow these simple example steps.
 
 ### Prerequisites
 
-To run this project, You’ll need to have
+To run this project, you’ll need to have:
 
 - npm
-  ```sh
-  Node v14.17.6 or greater
-  npm 6.14.15 or greater
-  ```
+Node v14.17.6 or greater
+npm 6.14.15 or greater
 
 ### Installation and Setup
 
 1. Clone the repo
-   ```sh
-   git clone https://ankitsingh_16@bitbucket.org/ankitsingh_16/fertilizer.git
-   ```
-2. Install packages
-   ```sh
-   npm install or yarn install
-   ```
-3. To start server
-   ```sh
-    npm start or yarn start
-   ```
-4. To visit App
-   ```sh
-   localhost:3000
-   ```
-   <p align="right">(<a href="#top">back to top</a>)</p>
+git clone https://github.com/sushanth-shetty11/fertilizer-supply-chain-dashboard.git
 
+2. Install packages
+   npm install
+3. To start the server
+   npm start
+4. To visit App
+   localhost:3000
+
+   
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+---
+
+## Project Overview & Features
+
+This React-based dashboard visualizes fertilizer requirements and availability data for various states across different months in India, aiming to provide stakeholders with clear supply chain insights.
+
+**Features include:**
+
+- **Interactive Bar Chart:** Displays fertilizer availability and requirements, dynamically filterable by state and month.
+- **Detailed Data Table:** Comprehensive sortable, filterable, paginated table of fertilizers built using Ag-Grid.
+- **Top Fertilizer Insights:** Lists top 5 fertilizers with most requirement and top 5 which are least available.
+- **Responsive & User Friendly:** Optimized for desktop and mobile with smooth scrolling, animations, and polished UI.
+
+### Tech Stack
+
+- React.js for the frontend.
+- Recharts for data visualizations.
+- Ag-Grid for advanced data table.
+- CSS Flexbox/Grid with modern styling.
+
+---
+
+## Future Enhancements
+
+- Ability to export data and charts as CSV or PDF.
+- User authentication and role management.
+- Connect to live API backend for real-time updates.
+- Implement predictive analytics for forecasting demands.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
